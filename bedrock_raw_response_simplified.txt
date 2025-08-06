@@ -1,0 +1,246 @@
+<regulatory_assessment>
+
+Let me analyze the regulatory requirements for a gin and tonic RTD with 10% alcohol:
+
+**Potentially Relevant FSANZ Standards:**
+
+1. **Standard 2.7.5 - Alcoholic Beverages**: Highly relevant as this is an alcoholic beverage with 10% alcohol content. This standard defines alcoholic beverages, sets compositional requirements, and establishes labeling requirements specific to alcoholic products.
+
+2. **Standard 1.2.1 - Application of Labelling and Other Information Requirements**: Relevant for general labeling requirements that apply to all foods, including alcoholic beverages.
+
+3. **Standard 1.2.2 - Food Identification Requirements**: Relevant for proper product identification and naming conventions.
+
+4. **Standard 1.2.3 - Information Requirements - Warning Statements, Advisory Statements and Declarations**: Highly relevant as alcoholic beverages require specific warning statements and advisory information.
+
+5. **Standard 1.2.4 - Labelling of Ingredients**: Relevant for ingredient listing requirements, particularly important for RTD products containing multiple components.
+
+6. **Standard 1.2.7 - Nutrition, Health and Related Claims**: Relevant if any nutritional or health claims are made, though typically restricted for alcoholic beverages.
+
+7. **Standard 1.2.8 - Nutrition Information Requirements**: May be relevant depending on whether nutrition panels are required or voluntary for this product category.
+
+8. **Standard 1.2.10 - Characterising Ingredients and Components of Food**: Relevant for gin and tonic components that may be characterizing ingredients.
+
+9. **Standard 1.3.1 - Food Additives**: Relevant for any additives used in flavoring, preservation, or processing of the RTD.
+
+10. **Standard 1.3.2 - Vitamins and Minerals**: May be relevant if fortification occurs, though uncommon in alcoholic beverages.
+
+11. **Standard 1.3.3 - Processing Aids**: Relevant for any processing aids used during manufacturing.
+
+12. **Standard 1.4.1 - Contaminants and Natural Toxicants**: Relevant for ensuring product safety regarding contaminants.
+
+13. **Standard 1.4.2 - Maximum Residue Limits**: Relevant for agricultural chemical residues in botanical ingredients.
+
+14. **Standard 1.6.1 - Microbiological Limits for Food**: May be relevant depending on processing method and shelf stability requirements.
+
+15. **Standard 3.2.2 - Food Safety Practices and General Requirements**: Relevant for manufacturing practices.
+
+**Areas of Concern/Ambiguity:**
+
+- The 10% alcohol content places this product in a specific category that may have different requirements than lower or higher alcohol products
+- RTD products may have specific requirements regarding the combination of alcoholic and non-alcoholic components
+- Gin-specific botanical ingredients may require careful consideration under additive and flavoring regulations
+- Tonic water components (particularly quinine) have specific regulatory considerations
+- Cross-border compliance between Australia and New Zealand may have nuances
+- Packaging requirements for alcoholic beverages may differ from standard food products
+
+</regulatory_assessment>
+
+# Compliance Checklist for Gin and Tonic RTD (10% Alcohol)
+
+## 1. Applicable FSANZ Food Standards Code
+
+[ ] **Standard 2.7.5 - Alcoholic Beverages**
+    - Confirm product meets definition of "other alcoholic beverage" (not beer, wine, or spirits)
+    - Verify 10% alcohol content compliance with category requirements
+    - Ensure all compositional standards are met
+
+[ ] **Standard 1.2.1 - Application of Labelling and Other Information Requirements**
+    - Apply general labelling requirements to alcoholic beverage
+    - Confirm exemptions and modifications for alcoholic products
+
+[ ] **Standard 1.2.2 - Food Identification Requirements**
+    - Establish appropriate product name reflecting gin and tonic composition
+    - Ensure name accurately describes the nature of the RTD product
+
+[ ] **Standard 1.2.3 - Information Requirements - Warning Statements, Advisory Statements and Declarations**
+    - Include mandatory pregnancy warning statements
+    - Apply responsible drinking advisory statements
+    - Include alcohol content declarations
+
+## 2. Compositional Requirements
+
+[ ] **Alcohol Content Verification (Standard 2.7.5)**
+    - Confirm 10% alcohol by volume at 20°C
+    - Tolerance: ±0.3% for products >8% alcohol
+    - Testing method: Distillation method or approved alternative
+
+[ ] **Gin Component Requirements**
+    - Verify gin component meets spirits definition if applicable
+    - Confirm botanical flavoring compliance with permitted additives
+    - Document juniper and other botanical sources
+
+[ ] **Tonic Component Requirements**
+    - Quinine content: Maximum 100mg/L in final product
+    - Verify carbonation levels if applicable
+    - Confirm sweetener compliance if used
+
+[ ] **Water Quality Standards**
+    - Ensure water meets potable water standards
+    - Document water treatment processes
+    - Verify microbiological safety of water source
+
+## 3. Labelling Requirements
+
+[ ] **Mandatory Label Elements (Standard 1.2.1)**
+    - Product name: "Gin and Tonic" or approved variation
+    - Lot identification
+    - Name and business address of supplier in Australia/New Zealand
+    - Country of origin statement
+    - Date marking (best before or use by)
+
+[ ] **Alcohol-Specific Labelling (Standard 2.7.5)**
+    - Alcohol content: "10% alc/vol" or "alcohol 10% by volume"
+    - Standard drinks information: Calculate and display number of standard drinks
+    - Pregnancy warning: "PREGNANCY WARNING: It is safest not to drink alcohol while pregnant"
+
+[ ] **Ingredient Declaration (Standard 1.2.4)**
+    - List all ingredients in descending order by weight
+    - Declare gin, tonic water components, and any additives
+    - Include specific allergen declarations if applicable
+    - Use appropriate class names for additives
+
+[ ] **Advisory Statements (Standard 1.2.3)**
+    - Include responsible consumption messaging
+    - Age restriction advisory: "Not suitable for persons under 18 years"
+    - Consider voluntary DrinkWise logo inclusion
+
+## 4. Food Additive Schedules
+
+[ ] **Permitted Additives Assessment (Standard 1.3.1)**
+    - Verify all flavoring substances are permitted
+    - Confirm preservatives comply with Schedule 1 limits
+    - Check carbonation agents if used (CO2)
+    - Validate any colorings used are permitted and within limits
+
+[ ] **Quinine Regulation**
+    - Confirm quinine use as flavoring agent
+    - Maximum limit: 100mg/L in final product
+    - Document source and purity of quinine
+
+[ ] **Sweetener Compliance (if applicable)**
+    - Verify any artificial sweeteners are permitted
+    - Confirm usage levels within prescribed limits
+    - Include required advisory statements for specific sweeteners
+
+## 5. Safety Standards
+
+[ ] **Contaminant Limits (Standard 1.4.1)**
+    - Heavy metals: Lead, cadmium, mercury within limits
+    - Methanol content: <1000mg/L for mixed alcoholic beverages
+    - Ethyl carbamate levels if applicable
+
+[ ] **Microbiological Standards (Standard 1.6.1)**
+    - Establish appropriate microbiological criteria
+    - Consider alcohol content preservation effect
+    - Implement HACCP-based monitoring
+
+[ ] **Maximum Residue Limits (Standard 1.4.2)**
+    - Test botanical ingredients for pesticide residues
+    - Verify compliance with MRL schedules
+    - Document supplier compliance certificates
+
+## 6. Manufacturing Requirements
+
+[ ] **Food Safety Standards (Standard 3.2.2)**
+    - Implement food safety program
+    - Establish critical control points for alcohol content
+    - Document cleaning and sanitization procedures
+    - Maintain temperature control during processing
+
+[ ] **Processing Aid Compliance (Standard 1.3.3)**
+    - Verify any processing aids used are permitted
+    - Confirm removal or reduction to acceptable levels
+    - Document processing aid usage and controls
+
+[ ] **Quality Assurance Systems**
+    - Implement batch testing protocols
+    - Establish shelf-life validation studies
+    - Document corrective action procedures
+
+## 7. Packaging Compliance
+
+[ ] **Container Requirements**
+    - Ensure packaging materials are food grade
+    - Verify compatibility with alcohol content
+    - Confirm closure integrity for carbonated products
+
+[ ] **Migration Testing**
+    - Conduct packaging migration studies if required
+    - Verify compliance with packaging standards
+    - Document material safety data
+
+[ ] **Tamper Evidence**
+    - Implement appropriate tamper-evident closures
+    - Consider consumer safety requirements
+    - Ensure closure maintains product integrity
+
+## 8. New Zealand-Specific Requirements
+
+[ ] **Sale and Supply of Alcohol Act 2012 Compliance**
+    - Verify product classification under NZ alcohol legislation
+    - Confirm licensing requirements for manufacture/import
+    - Ensure compliance with advertising restrictions
+
+[ ] **New Zealand Food Act 2014**
+    - Register as food business if manufacturing in NZ
+    - Implement risk-based measure compliance
+    - Maintain food control plan or national programme compliance
+
+[ ] **Customs and Excise Requirements**
+    - Calculate applicable excise duties
+    - Ensure proper customs classification
+    - Document alcohol strength for duty purposes
+
+## 9. Testing and Verification
+
+[ ] **Analytical Testing Program**
+    - Alcohol content: Every batch using validated method
+    - Quinine content: Regular verification testing
+    - Microbiological testing: As per established schedule
+    - Contaminant testing: According to risk assessment
+
+[ ] **Method Validation**
+    - Validate alcohol determination method
+    - Confirm analytical laboratory accreditation
+    - Establish testing frequency and acceptance criteria
+
+[ ] **Shelf-Life Studies**
+    - Conduct accelerated and real-time stability studies
+    - Monitor alcohol content stability
+    - Assess flavor and quality degradation
+
+## 10. Record Keeping and Traceability
+
+[ ] **Batch Records**
+    - Maintain detailed production records
+    - Document all ingredient sources and lot numbers
+    - Record alcohol content testing results
+    - Track packaging materials and suppliers
+
+[ ] **Supplier Verification**
+    - Maintain certificates of analysis for gin component
+    - Document tonic ingredient specifications
+    - Verify supplier food safety certifications
+    - Establish supplier audit program
+
+[ ] **Regulatory Documentation**
+    - Maintain copies of all relevant standards
+    - Document compliance assessment decisions
+    - Keep records of any regulatory correspondence
+    - Establish document control and retention procedures
+
+[ ] **Traceability Systems**
+    - Implement one-step forward, one-step back traceability
+    - Maintain distribution records
+    - Establish recall procedures and contact systems
+    - Document traceability testing and verification

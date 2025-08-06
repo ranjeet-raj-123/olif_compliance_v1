@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FSANZ Compliance Module - olif.ai</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <meta name="description" content="Generate comprehensive FSANZ compliance checklists for New Zealand food products">
+    <meta name="keywords" content="FSANZ, compliance, food safety, New Zealand, regulatory">
+</head>
+
+<body>
+    <div id="app">
+        <header class="header">
+            <div class="container">
+                <h1>FSANZ Compliance Module</h1>
+                <p>Generate comprehensive compliance checklists for New Zealand food products</p>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="container">
+                <!-- Navigation between input methods -->
+                <div class="input-method-nav" style="margin-bottom: 2rem; text-align: center;">
+                    <div class="nav-buttons" style="display: inline-flex; gap: 1rem; background: var(--surface-color); padding: 0.5rem; border-radius: var(--border-radius-lg); border: 1px solid var(--border-color);">
+                        <button id="nav-simple-form" class="nav-btn active" style="padding: 0.75rem 1.5rem; border: none; background: var(--primary-color); color: white; border-radius: var(--border-radius); cursor: pointer; font-weight: 500; transition: var(--transition);">
+                            Quick Analysis
+                        </button>
+                        <button id="nav-detailed-form" class="nav-btn" style="padding: 0.75rem 1.5rem; border: none; background: transparent; color: var(--text-secondary); border-radius: var(--border-radius); cursor: pointer; font-weight: 500; transition: var(--transition);">
+                            Detailed Form
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Simplified product input form -->
+                <div id="simplified-form-container"></div>
+
+                <!-- Detailed product input form -->
+                <div id="product-form-container" style="display: none;"></div>
+
+                <!-- Compliance dashboard will be loaded here -->
+                <div id="compliance-dashboard" style="display: none;"></div>
+
+                <!-- Loading overlay -->
+                <div id="loading-overlay" class="hidden" style="
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(0, 0, 0, 0.5);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 9999;
+                ">
+                    <div class="card" style="text-align: center; padding: 2rem;">
+                        <div class="spinner mb-4" style="width: 2rem; height: 2rem;"></div>
+                        <p id="loading-message">Loading...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer" style="
+            margin-top: 4rem;
+            padding: 2rem 0;
+            border-top: 1px solid var(--border-color);
+            background: var(--surface-color);
+        ">
+            <div class="container text-center">
+                <p class="text-secondary text-sm">
+                    Powered by <strong>olif.ai</strong> |
+                    FSANZ compliance guidance for New Zealand food products
+                </p>
+                <div id="debug-info" style="margin-top: 1rem; font-size: 0.75rem; color: var(--text-muted);">
+                    <span id="app-status">Loading...</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Load scripts in correct order -->
+    <script src="js/utils/helpers.js"></script>
+    <script src="js/utils/api.js"></script>
+    <script src="js/components/BaseComponent.js"></script>
+    <script src="js/components/ProductForm.js"></script>
+    <script src="js/components/SimplifiedProductForm.js"></script>
+    <script src="js/components/ComplianceDashboard.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
